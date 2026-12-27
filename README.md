@@ -51,3 +51,5 @@ Issues and pull requests are welcome! If you find AITutor helpful, consider star
 ## License
 
 Licensed under the [MIT License](LICENSE).
+
+Use the mock test as a revision aid, and check any surprising explanation or answer against your textbook or class notes before an exam. When setting up locally, copy the example environment files first and keep real API keys out of commits and screenshots.
